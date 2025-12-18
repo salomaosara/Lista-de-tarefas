@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #F7F5F0;
+}
+
+h1 {
+    color: #5f3f29;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.objetivo {
+    background-color: #E8E1DA;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-left: 4px solid #C4ADA1;
+}
+  
+.area-entrada {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#inputTarefa {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #977656;
+    font-size: 16px;
+}
+
+.btnListaTarefas {
+    background-color: #96745D;
+    color: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 15px;
+}
+
+.btnListaTarefas:hover {
+    background-color: #a48a78;
+    border-radius: 10px;
+}
+
+#listaTarefas {
+    list-style: none;
+    padding: 0;
+}
+
+.item-tarefa {
+    background-color: #e1dedc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #c7b5a9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+      
+.divLixeira {
+    display: flex;
+    gap: 5px;
+}
+
+.divTarefas{
+    background-color: #E8E1DA;
+    border: 1px solid #D9CDC5;
+    padding: 15px 15px;
+}
+.divBtn{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btnLixeira{
+    width: 20px;
+    cursor: pointer;
+}    

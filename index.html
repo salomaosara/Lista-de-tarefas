@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6ª Avaliação da Disciplina PFEI - Trabalho de JavaScript</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Lista de Tarefas da Sara</h1>
+    
+    <div class="objetivo">
+        <strong>Objetivo:</strong> Implemente as funcionalidades de "Limpar Lista" e "Ordenar Lista"
+    </div>
+    
+    <div class="area-entrada">
+        <input type="text" id="inputTarefa" placeholder="Digite uma nova tarefa...">
+        <button class="btnListaTarefas" cid="botaoAdicionar" onclick="adicionarLista()">Adicionar</button>
+    </div>
+    
+    <div class="divTarefas">
+        <strong>Lista de Tarefas:</strong>
+        <ul id="listaTarefas">
+        <!-- As tarefas aparecerão aqui -->
+        </ul> 
+        <div class="divBtn">
+                <button class="btnListaTarefas" onclick="limparLista()">Limpar Lista</button>
+                <button class="btnListaTarefas" onclick="ordenarLista()">Ordenar Lista</button>
+    </div> 
+
+</body>
+</html>
